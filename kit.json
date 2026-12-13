@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "commander-keen-4-pc-toolkit",
+  "name": "Commander Keen 4: Secret of the Oracle Co-op Kit",
+  "system": "PC",
+  "edition": "USA v1.0",
+  "mode": "2-4 players rescue together",
+  "requirements": "Commander Keen 4: Secret of the Oracle USA v1.0 ROM, PC emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/commander-keen-4-pc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
